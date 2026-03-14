@@ -1,6 +1,6 @@
 ## GriviLabs Company Profile Documentation
 
-- [[Overview|Home]]
+- [[Overview]]
 - **Phases**
   - [[Phase 1 : Setup Awal]]
   - Phase 2: Desain + Warna

@@ -33,3 +33,4 @@ Website company profile GriviLabs, sebuah bisnis jasa web development yang Targe
 ## Dokumentasi Per Phase
 
 - [[Phase 1 : Setup Awal]]
+- [[Phase 2 : Design System & Color Palette]]

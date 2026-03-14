@@ -29,5 +29,3 @@
 ## Catatan
 - Semua warna menggunakan CSS variables, bukan hardcode. Ganti palette cukup edit `index.css`
 - Navbar transparan saat di atas, berubah jadi solid + blur saat scroll
-
-## Next: Phase 3 : Autentikasi

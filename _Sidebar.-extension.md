@@ -2,7 +2,7 @@
 
 - [[Overview|Home]]
 - **Phases**
-  - [[Phase-1-Setup-Awal|Phase 1: Setup Awal]]
+  - [[Phase 1 : Setup Awal]]
   - Phase 2: Desain + Warna
   - Phase 3: Autentikasi
   - Phase 4: Home + About

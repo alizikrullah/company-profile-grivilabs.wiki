@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Phase 7: Integrasi Contentful + Halaman Blog List &amp; Detail</h1>
+<!--StartFragment--><html><head></head><body><h1>Phase 7 : Integrasi Contentful + Halaman Blog List &amp; Detail</h1>
 <h2>Overview</h2>
 <p>Phase ini membangun sistem blog dengan arsitektur hybrid: Contentful sebagai CMS untuk artikel editorial, dan Supabase untuk artikel yang dibuat langsung dari website. Halaman Blog List di-redesign dengan featured card dan grid layout. Halaman Blog Detail dilengkapi admin actions (Edit &amp; Hapus) dengan modal konfirmasi delete.</p>
 <hr>

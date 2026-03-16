@@ -1,4 +1,4 @@
-# Phase 3: Authentication & Auth System
+# Phase 3 : Authentication & Auth System
 
 ## Overview
 Phase ini membangun sistem autentikasi lengkap menggunakan Supabase sebagai backend, termasuk role management, protected routes, dan komponen yang auth-aware.
